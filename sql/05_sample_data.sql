@@ -51,20 +51,6 @@ VALUES
 
 
 
-INSERT INTO ENROLLMENTS
-(EnrollID, CourseID, StudentID, EnrollDate, Grade, Status)
-VALUES
-(enrollments_seq.NEXTVAL, 1, 1, SYSDATE, NULL, 'Enrolled');
-
-INSERT INTO ENROLLMENTS
-(EnrollID, CourseID, StudentID, EnrollDate, Grade, Status)
-VALUES
-(enrollments_seq.NEXTVAL, 2, 1, SYSDATE, NULL, 'Enrolled');
-
-INSERT INTO ENROLLMENTS
-(EnrollID, CourseID, StudentID, EnrollDate, Grade, Status)
-VALUES
-(enrollments_seq.NEXTVAL, 1, 2, SYSDATE, NULL, 'Enrolled');
 
 
 
@@ -76,4 +62,4 @@ SELECT * FROM COURSES;
 
 SELECT * FROM STUDENTS;
 
-SELECT * FROM ENROLLMENTS;
+
