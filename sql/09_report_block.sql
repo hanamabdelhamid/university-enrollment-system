@@ -1,7 +1,3 @@
--- ============================================================
--- Part (f): Enrollment reporting block
--- Run as USER1
--- ============================================================
 SET SERVEROUTPUT ON SIZE UNLIMITED
 
 DECLARE
@@ -25,14 +21,14 @@ BEGIN
         ORDER  BY e.EnrollID
     ) LOOP
 
-        -- NULL grade => 'Not graded'
+
         IF rec.Grade IS NULL THEN
             v_grade_txt := 'Not graded';
         ELSE
             v_grade_txt := TO_CHAR(rec.Grade, 'FM990.00');
         END IF;
 
-        -- Status label
+        
         IF rec.Status = 'ENROLLED' THEN
             v_status_lbl := 'Currently enrolled';
         ELSIF rec.Status = 'COMPLETED' THEN
