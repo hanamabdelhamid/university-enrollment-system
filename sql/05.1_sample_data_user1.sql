@@ -50,10 +50,6 @@ VALUES
 (students_seq.NEXTVAL, 'Youssef Ahmed', '01010000005');
 
 
-
-
-
-
 COMMIT;
 
 
@@ -61,5 +57,3 @@ COMMIT;
 SELECT * FROM COURSES;
 
 SELECT * FROM STUDENTS;
-
-

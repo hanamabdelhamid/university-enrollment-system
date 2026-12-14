@@ -1,4 +1,3 @@
-
 SAVEPOINT test_start;
 
 BEGIN

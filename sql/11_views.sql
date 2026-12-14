@@ -1,4 +1,3 @@
-
 CREATE OR REPLACE VIEW V_Enrollments_DETAILS AS
 SELECT e.EnrollID,
        e.EnrollDate,
@@ -23,3 +22,18 @@ FROM   Enrollments e
 JOIN   Courses     c ON c.CourseID = e.CourseID
 WHERE  e.Status <> 'DROPPED'
 GROUP  BY c.Department;
+
+
+
+
+
+
+
+
+SELECT *
+FROM V_Enrollments_DETAILS
+ORDER BY EnrollID;
+
+SELECT *
+FROM V_Enrollments_SUMMARY
+ORDER BY Department;
